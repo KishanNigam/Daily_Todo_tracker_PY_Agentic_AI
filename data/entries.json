@@ -1,0 +1,36 @@
+[
+    {
+        "type": "ADO",
+        "story": "US-343212",
+        "description": "Tcode Update",
+        "work_done": "Update the batch file for TCODE variable",
+        "hours": "2",
+        "remaining": "3",
+        "created_on": "2026-07-17 01:54:28"
+    },
+    {
+        "type": "SUPPORT",
+        "user": "ssss",
+        "description": "asddsd",
+        "hours": "4",
+        "created_on": "2026-07-17 02:00:49"
+    },
+    {
+        "type": "ADO",
+        "story": "232",
+        "description": "scsd",
+        "work_done": "dssd",
+        "hours": "4",
+        "remaining": "2",
+        "id": "9357fcde-c5e5-4c50-abae-dec1b0eb78ff",
+        "created_on": "2026-07-17 02:07:47"
+    },
+    {
+        "type": "SUPPORT",
+        "user": "Seta",
+        "description": "sdfsd",
+        "hours": "222",
+        "id": "4a7f17d0-eafa-4fb8-bc09-becf20a4463d",
+        "created_on": "2026-07-17 02:08:00"
+    }
+]
